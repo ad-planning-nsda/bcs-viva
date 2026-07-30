@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Viva Board — BCS Foreign Affairs Preparation</title>
+<meta name="description" content="A Bangladeshi diplomat's viva voce practice desk: Foreign Affairs questions, current developments, and mock board sessions." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header class="vb-header">
+  <div class="vb-seal" aria-hidden="true">
+    <svg viewBox="0 0 100 100" width="46" height="46">
+      <circle cx="50" cy="50" r="46" fill="none" stroke="var(--green)" stroke-width="3"/>
+      <circle cx="50" cy="50" r="38" fill="none" stroke="var(--red)" stroke-width="1.5"/>
+      <path d="M50 20 L58 45 L50 40 L42 45 Z" fill="var(--green)"/>
+      <text x="50" y="70" text-anchor="middle" font-family="IBM Plex Mono" font-size="9" fill="var(--green)" font-weight="600">VIVA</text>
+      <text x="50" y="80" text-anchor="middle" font-family="IBM Plex Mono" font-size="7" fill="var(--ink-soft)">BOARD</text>
+    </svg>
+  </div>
+  <div class="vb-title">
+    <div class="vb-title__main">Viva Board</div>
+    <div class="vb-title__sub">BCS Foreign Affairs · Viva Voce Practice Desk</div>
+  </div>
+  <nav class="vb-nav" id="vb-nav">
+    <button data-view="dashboard" class="vb-navbtn vb-navbtn--active">Dashboard</button>
+    <button data-view="mockviva" class="vb-navbtn">Mock Viva</button>
+    <button data-view="browse" class="vb-navbtn">Browse Topics</button>
+    <button data-view="currentaffairs" class="vb-navbtn">Today's Paper</button>
+    <button data-view="review" class="vb-navbtn">Bookmarks &amp; Weak List</button>
+    <button data-view="resources" class="vb-navbtn">Resources</button>
+    <button data-view="about" class="vb-navbtn">About</button>
+  </nav>
+</header>
+
+<main id="vb-main" class="vb-main"></main>
+
+<footer class="vb-footer">
+  Content last refreshed 30 July 2026 — always verify current-affairs facts against today's newspaper before your actual viva. Everything here runs in your browser; nothing is uploaded anywhere.
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
